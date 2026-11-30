@@ -1,14 +1,14 @@
 {
-  "commits": 1125,
+  "commits": 1129,
   "reposTouched": 42,
-  "linesChanged": 897651,
-  "additions": 782758,
-  "deletions": 114893,
-  "netLines": 667865,
+  "linesChanged": 897662,
+  "additions": 782764,
+  "deletions": 114898,
+  "netLines": 667866,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "Fix price slider range growing without a guide, Android 0.2.0",
-    "date": "2026-11-28T13:15:35.000+02:00"
+    "message": "ios: fix two compile errors on main (catch error shadowed the binding, swipe confirm opacity type)",
+    "date": "2026-11-29T22:38:09.000+02:00"
   },
-  "updatedAt": "2026-11-29T18:27:07.659Z"
+  "updatedAt": "2026-11-30T01:00:58.981Z"
 }
