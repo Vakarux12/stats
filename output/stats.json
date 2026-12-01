@@ -1,14 +1,14 @@
 {
-  "commits": 1134,
+  "commits": 1136,
   "reposTouched": 42,
-  "linesChanged": 900075,
-  "additions": 785024,
-  "deletions": 115051,
-  "netLines": 669973,
+  "linesChanged": 900115,
+  "additions": 785057,
+  "deletions": 115058,
+  "netLines": 669999,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "Prerender public Home by Verko pages for crawlers (#55)",
-    "date": "2026-11-30T23:00:42.000+02:00"
+    "message": "Send GA sign_up and post_task only on the production host (#56)",
+    "date": "2026-12-01T13:20:47.000+02:00"
   },
-  "updatedAt": "2026-11-30T23:52:46.761Z"
+  "updatedAt": "2026-12-01T13:38:31.877Z"
 }
