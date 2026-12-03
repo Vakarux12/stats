@@ -1,14 +1,14 @@
 {
-  "commits": 1138,
+  "commits": 1163,
   "reposTouched": 42,
-  "linesChanged": 901797,
-  "additions": 786391,
-  "deletions": 115406,
-  "netLines": 670985,
+  "linesChanged": 909559,
+  "additions": 792722,
+  "deletions": 116837,
+  "netLines": 675885,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "SEO titles, service-page copy, and utility prerender (#57)",
-    "date": "2026-12-01T23:28:37.000+02:00"
+    "message": "ios: the chat name pill opens the profile with the normal push again, no zoom",
+    "date": "2026-12-03T17:30:05.000+02:00"
   },
-  "updatedAt": "2026-12-02T12:10:31.707Z"
+  "updatedAt": "2026-12-03T15:32:00.782Z"
 }
