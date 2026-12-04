@@ -1,14 +1,14 @@
 {
-  "commits": 1163,
-  "reposTouched": 42,
-  "linesChanged": 909559,
-  "additions": 792722,
-  "deletions": 116837,
-  "netLines": 675885,
+  "commits": 1161,
+  "reposTouched": 34,
+  "linesChanged": 959250,
+  "additions": 837731,
+  "deletions": 121519,
+  "netLines": 716212,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "ios: the chat name pill opens the profile with the normal push again, no zoom",
-    "date": "2026-12-03T17:30:05.000+02:00"
+    "message": "i18n: replace all inline tr() with shared keyed catalog + OTA autofetch, polish maps & swipe animations",
+    "date": "2026-12-03T23:18:36.000+02:00"
   },
-  "updatedAt": "2026-12-03T15:32:00.782Z"
+  "updatedAt": "2026-12-04T10:22:30.342Z"
 }
