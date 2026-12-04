@@ -1,14 +1,14 @@
 {
-  "commits": 1161,
+  "commits": 1163,
   "reposTouched": 34,
-  "linesChanged": 959250,
-  "additions": 837731,
-  "deletions": 121519,
-  "netLines": 716212,
+  "linesChanged": 962174,
+  "additions": 840571,
+  "deletions": 121603,
+  "netLines": 718968,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "i18n: replace all inline tr() with shared keyed catalog + OTA autofetch, polish maps & swipe animations",
-    "date": "2026-12-03T23:18:36.000+02:00"
+    "message": "Serve /wallet as an SPA route",
+    "date": "2026-12-04T19:36:40.000+02:00"
   },
-  "updatedAt": "2026-12-04T10:22:30.342Z"
+  "updatedAt": "2026-12-04T17:38:38.947Z"
 }
