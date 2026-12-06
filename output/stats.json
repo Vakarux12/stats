@@ -1,14 +1,14 @@
 {
-  "commits": 1185,
+  "commits": 1190,
   "reposTouched": 34,
-  "linesChanged": 967775,
-  "additions": 845245,
-  "deletions": 122530,
-  "netLines": 722715,
+  "linesChanged": 987095,
+  "additions": 862634,
+  "deletions": 124461,
+  "netLines": 738173,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "Youth backend slice 1: Dokobit eID, Parent Co-Pilot API, softened Terms §3",
-    "date": "2026-12-06T01:29:19.000+02:00"
+    "message": "Smart-ID sign-in, 14+ accounts and updated Terms",
+    "date": "2026-12-06T15:52:46.000+02:00"
   },
-  "updatedAt": "2026-12-06T05:18:16.252Z"
+  "updatedAt": "2026-12-06T15:01:23.720Z"
 }
