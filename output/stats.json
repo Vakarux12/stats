@@ -1,5 +1,5 @@
 {
-  "commits": 1180,
+  "commits": 1185,
   "reposTouched": 34,
   "linesChanged": 967775,
   "additions": 845245,
@@ -10,5 +10,5 @@
     "message": "Youth backend slice 1: Dokobit eID, Parent Co-Pilot API, softened Terms §3",
     "date": "2026-12-06T01:29:19.000+02:00"
   },
-  "updatedAt": "2026-12-05T23:42:49.945Z"
+  "updatedAt": "2026-12-06T05:18:16.252Z"
 }
