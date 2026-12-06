@@ -1,14 +1,14 @@
 {
-  "commits": 792,
+  "commits": 798,
   "reposTouched": 37,
-  "linesChanged": 26785,
-  "additions": 19887,
-  "deletions": 6898,
-  "netLines": 12989,
+  "linesChanged": 36557,
+  "additions": 29398,
+  "deletions": 7159,
+  "netLines": 22239,
   "latestCommit": {
-    "repo": "adasjusk/adasjusk",
-    "message": "Update contrib-heatmap.svg [skip ci]",
-    "date": "2026-12-06T06:39:43.000Z"
+    "repo": "adasjusk/adasjusk.github.io",
+    "message": "forgot the projects... here they are with llms regened",
+    "date": "2026-12-06T21:31:29.000+02:00"
   },
-  "updatedAt": "2026-12-06T15:01:23.720Z"
+  "updatedAt": "2026-12-06T22:34:28.452Z"
 }

@@ -1,14 +1,14 @@
 {
-  "commits": 1190,
-  "reposTouched": 34,
-  "linesChanged": 987095,
-  "additions": 862634,
-  "deletions": 124461,
-  "netLines": 738173,
+  "commits": 1209,
+  "reposTouched": 42,
+  "linesChanged": 987756,
+  "additions": 863280,
+  "deletions": 124476,
+  "netLines": 738804,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "Smart-ID sign-in, 14+ accounts and updated Terms",
-    "date": "2026-12-06T15:52:46.000+02:00"
+    "message": "add research: what to add to verko to get more people",
+    "date": "2026-12-06T23:47:24.000+02:00"
   },
-  "updatedAt": "2026-12-06T15:01:23.720Z"
+  "updatedAt": "2026-12-06T22:34:28.452Z"
 }
