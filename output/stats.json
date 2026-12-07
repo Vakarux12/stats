@@ -1,14 +1,14 @@
 {
-  "commits": 1210,
+  "commits": 1215,
   "reposTouched": 42,
-  "linesChanged": 987756,
-  "additions": 863280,
-  "deletions": 124476,
-  "netLines": 738804,
+  "linesChanged": 987972,
+  "additions": 863438,
+  "deletions": 124534,
+  "netLines": 738904,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "add research: what to add to verko to get more people",
-    "date": "2026-12-06T23:47:24.000+02:00"
+    "message": "show MB VERKO as the operator instead of a private person",
+    "date": "2026-12-07T15:38:47.000+02:00"
   },
-  "updatedAt": "2026-12-07T03:57:01.398Z"
+  "updatedAt": "2026-12-07T14:40:57.779Z"
 }
