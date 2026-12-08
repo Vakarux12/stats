@@ -1,14 +1,14 @@
 {
-  "commits": 1215,
+  "commits": 1220,
   "reposTouched": 42,
-  "linesChanged": 987972,
-  "additions": 863438,
-  "deletions": 124534,
-  "netLines": 738904,
+  "linesChanged": 991672,
+  "additions": 866710,
+  "deletions": 124962,
+  "netLines": 741748,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "show MB VERKO as the operator instead of a private person",
-    "date": "2026-12-07T15:38:47.000+02:00"
+    "message": "Native parent page and live help alarm on all platforms, websocket for help ring/resolve, Android done/terms tick fix, iOS locate fix",
+    "date": "2026-12-07T19:45:17.000+02:00"
   },
-  "updatedAt": "2026-12-07T14:40:57.779Z"
+  "updatedAt": "2026-12-08T03:56:29.231Z"
 }
