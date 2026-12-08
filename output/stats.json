@@ -1,14 +1,14 @@
 {
-  "commits": 1220,
+  "commits": 1225,
   "reposTouched": 42,
-  "linesChanged": 991672,
-  "additions": 866710,
-  "deletions": 124962,
-  "netLines": 741748,
+  "linesChanged": 997287,
+  "additions": 869860,
+  "deletions": 127427,
+  "netLines": 742433,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "Native parent page and live help alarm on all platforms, websocket for help ring/resolve, Android done/terms tick fix, iOS locate fix",
-    "date": "2026-12-07T19:45:17.000+02:00"
+    "message": "revert v4 spacing and radius tokens",
+    "date": "2026-12-08T15:51:33.000+02:00"
   },
-  "updatedAt": "2026-12-08T03:56:29.231Z"
+  "updatedAt": "2026-12-08T15:08:33.906Z"
 }
