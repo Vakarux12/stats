@@ -1,14 +1,14 @@
 {
-  "commits": 1225,
+  "commits": 1226,
   "reposTouched": 42,
-  "linesChanged": 997287,
-  "additions": 869860,
-  "deletions": 127427,
-  "netLines": 742433,
+  "linesChanged": 998048,
+  "additions": 870462,
+  "deletions": 127586,
+  "netLines": 742876,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "revert v4 spacing and radius tokens",
-    "date": "2026-12-08T15:51:33.000+02:00"
+    "message": "Android magic link signs in on the screen it opens, phone verify explains its errors on all platforms, digit keyboard for the phone field, live location with a direction cone on the way map on all platforms",
+    "date": "2026-12-08T18:14:00.000+02:00"
   },
-  "updatedAt": "2026-12-08T15:08:33.906Z"
+  "updatedAt": "2026-12-09T01:35:30.891Z"
 }
