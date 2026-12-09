@@ -1,14 +1,14 @@
 {
-  "commits": 1226,
+  "commits": 1227,
   "reposTouched": 42,
-  "linesChanged": 998048,
-  "additions": 870462,
-  "deletions": 127586,
-  "netLines": 742876,
+  "linesChanged": 998152,
+  "additions": 870531,
+  "deletions": 127621,
+  "netLines": 742910,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "Android magic link signs in on the screen it opens, phone verify explains its errors on all platforms, digit keyboard for the phone field, live location with a direction cone on the way map on all platforms",
-    "date": "2026-12-08T18:14:00.000+02:00"
+    "message": "Losing offers turn declined and the other chats are told the job is taken, withdrawn and replaced offers say so on all platforms. Notification badge no longer cut off by the bell on Android, button shine keeps its round ends on Android, way map keeps your dot after sharing goes off in Safari, Lite links go to home.verko.lt/lite",
+    "date": "2026-12-09T10:09:37.000+02:00"
   },
-  "updatedAt": "2026-12-09T01:35:30.891Z"
+  "updatedAt": "2026-12-09T14:04:17.239Z"
 }
