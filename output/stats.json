@@ -1,14 +1,14 @@
 {
-  "commits": 1271,
+  "commits": 1273,
   "reposTouched": 43,
-  "linesChanged": 1012506,
-  "additions": 880817,
-  "deletions": 131689,
-  "netLines": 749128,
+  "linesChanged": 1012636,
+  "additions": 880901,
+  "deletions": 131735,
+  "netLines": 749166,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "faster backend: read cache, batched last seen writes, feed and search indexes",
-    "date": "2026-12-13T01:07:18.000+02:00"
+    "message": "Lite: new design and redirect for browsers that can't run the app",
+    "date": "2026-12-14T10:44:20.000+02:00"
   },
-  "updatedAt": "2026-12-14T15:08:59.062Z"
+  "updatedAt": "2026-12-15T12:23:48.218Z"
 }
