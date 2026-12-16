@@ -1,14 +1,14 @@
 {
-  "commits": 1273,
+  "commits": 1274,
   "reposTouched": 43,
-  "linesChanged": 1012636,
-  "additions": 880901,
-  "deletions": 131735,
-  "netLines": 749166,
+  "linesChanged": 1013572,
+  "additions": 881553,
+  "deletions": 132019,
+  "netLines": 749534,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "Lite: new design and redirect for browsers that can't run the app",
-    "date": "2026-12-14T10:44:20.000+02:00"
+    "message": "Eliminate UI flashes, uncached revisits, and toggle races across web, Android, and iOS",
+    "date": "2026-12-16T07:31:59.000+02:00"
   },
-  "updatedAt": "2026-12-15T12:23:48.218Z"
+  "updatedAt": "2026-12-16T06:17:07.522Z"
 }
