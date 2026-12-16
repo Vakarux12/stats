@@ -1,14 +1,14 @@
 {
-  "commits": 1274,
+  "commits": 1280,
   "reposTouched": 43,
-  "linesChanged": 1013572,
-  "additions": 881553,
-  "deletions": 132019,
-  "netLines": 749534,
+  "linesChanged": 1015678,
+  "additions": 883385,
+  "deletions": 132293,
+  "netLines": 751092,
   "latestCommit": {
-    "repo": "Vakarux12/service-app",
-    "message": "Eliminate UI flashes, uncached revisits, and toggle races across web, Android, and iOS",
-    "date": "2026-12-16T07:31:59.000+02:00"
+    "repo": "Vakarux12/service-page",
+    "message": "Keep MB VERKO operator line in footer",
+    "date": "2026-12-16T14:11:57.000+02:00"
   },
-  "updatedAt": "2026-12-16T06:17:07.522Z"
+  "updatedAt": "2026-12-16T17:44:37.265Z"
 }
