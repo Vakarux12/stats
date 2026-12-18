@@ -1,14 +1,14 @@
 {
-  "commits": 1286,
+  "commits": 1288,
   "reposTouched": 43,
-  "linesChanged": 1018156,
-  "additions": 885718,
-  "deletions": 132438,
-  "netLines": 753280,
+  "linesChanged": 1022257,
+  "additions": 889512,
+  "deletions": 132745,
+  "netLines": 756767,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "i18n: generated reach strings for apps",
-    "date": "2026-12-18T12:43:47.000+02:00"
+    "message": "write to one helper, guests verify a phone before a job goes live, share your own profile",
+    "date": "2026-12-19T00:37:01.000+02:00"
   },
-  "updatedAt": "2026-12-18T19:25:59.671Z"
+  "updatedAt": "2026-12-18T23:16:58.336Z"
 }
