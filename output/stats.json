@@ -1,14 +1,14 @@
 {
-  "commits": 1304,
+  "commits": 1309,
   "reposTouched": 43,
-  "linesChanged": 1025242,
-  "additions": 891483,
-  "deletions": 133759,
-  "netLines": 757724,
+  "linesChanged": 1025322,
+  "additions": 891544,
+  "deletions": 133778,
+  "netLines": 757766,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "write screen redesigned as the request card addressed to the helper on web, android and ios, with when, district and budget pickers from posting and the helper's own price for the job. finished job \"post again\" button showed a raw key on android and ios, the i18n check now fails on keys missing from the catalog. job hints share one set of catalog keys, comments reworded to the comment rules",
-    "date": "2026-12-19T17:18:31.000+02:00"
+    "message": "Merge pull request #101 from Vakarux12/cursor/homepage-mobile-lcp-6efe",
+    "date": "2026-12-20T00:04:09.000+02:00"
   },
-  "updatedAt": "2026-12-19T19:28:44.936Z"
+  "updatedAt": "2026-12-19T22:42:37.810Z"
 }
