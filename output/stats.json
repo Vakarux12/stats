@@ -1,5 +1,5 @@
 {
-  "commits": 1303,
+  "commits": 1304,
   "reposTouched": 43,
   "linesChanged": 1025242,
   "additions": 891483,
@@ -7,8 +7,8 @@
   "netLines": 757724,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "CLAUDE.md is half as long with the same rules",
-    "date": "2026-12-19T17:07:08.000+02:00"
+    "message": "write screen redesigned as the request card addressed to the helper on web, android and ios, with when, district and budget pickers from posting and the helper's own price for the job. finished job \"post again\" button showed a raw key on android and ios, the i18n check now fails on keys missing from the catalog. job hints share one set of catalog keys, comments reworded to the comment rules",
+    "date": "2026-12-19T17:18:31.000+02:00"
   },
-  "updatedAt": "2026-12-19T15:18:31.181Z"
+  "updatedAt": "2026-12-19T19:28:44.936Z"
 }
