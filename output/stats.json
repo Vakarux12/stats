@@ -1,14 +1,14 @@
 {
-  "commits": 1289,
+  "commits": 1295,
   "reposTouched": 43,
-  "linesChanged": 1022257,
-  "additions": 889512,
-  "deletions": 132745,
-  "netLines": 756767,
+  "linesChanged": 1023046,
+  "additions": 889989,
+  "deletions": 133057,
+  "netLines": 756932,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "write to one helper, guests verify a phone before a job goes live, share your own profile",
-    "date": "2026-12-19T00:37:01.000+02:00"
+    "message": "same phone model no longer counts as the same device, a web fingerprint needs the same network too, fingerprint adds user settings, ios device id is recorded again, privacy policy says what the device id is",
+    "date": "2026-12-19T11:46:27.000+02:00"
   },
-  "updatedAt": "2026-12-19T03:30:24.260Z"
+  "updatedAt": "2026-12-19T09:48:34.582Z"
 }
