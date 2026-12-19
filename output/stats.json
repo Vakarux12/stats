@@ -1,14 +1,14 @@
 {
-  "commits": 1295,
+  "commits": 1303,
   "reposTouched": 43,
-  "linesChanged": 1023046,
-  "additions": 889989,
-  "deletions": 133057,
-  "netLines": 756932,
+  "linesChanged": 1025242,
+  "additions": 891483,
+  "deletions": 133759,
+  "netLines": 757724,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "same phone model no longer counts as the same device, a web fingerprint needs the same network too, fingerprint adds user settings, ios device id is recorded again, privacy policy says what the device id is",
-    "date": "2026-12-19T11:46:27.000+02:00"
+    "message": "CLAUDE.md is half as long with the same rules",
+    "date": "2026-12-19T17:07:08.000+02:00"
   },
-  "updatedAt": "2026-12-19T09:48:34.582Z"
+  "updatedAt": "2026-12-19T15:18:31.181Z"
 }
