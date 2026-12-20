@@ -1,14 +1,14 @@
 {
-  "commits": 1317,
+  "commits": 1333,
   "reposTouched": 43,
-  "linesChanged": 1026145,
-  "additions": 892286,
-  "deletions": 133859,
-  "netLines": 758427,
+  "linesChanged": 1028745,
+  "additions": 894576,
+  "deletions": 134169,
+  "netLines": 760407,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "Merge pull request #103 from Vakarux12/t3/vilnius-seo-overnight-boost",
-    "date": "2026-12-20T07:52:22.000+02:00"
+    "message": "keep dead push tokens as revoked and show them in admin devices",
+    "date": "2026-12-20T14:25:52.000+02:00"
   },
-  "updatedAt": "2026-12-20T07:29:11.287Z"
+  "updatedAt": "2026-12-20T13:59:54.638Z"
 }
