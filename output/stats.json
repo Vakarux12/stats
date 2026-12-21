@@ -1,14 +1,14 @@
 {
-  "commits": 1335,
+  "commits": 1354,
   "reposTouched": 43,
-  "linesChanged": 1028754,
-  "additions": 894581,
-  "deletions": 134173,
-  "netLines": 760408,
+  "linesChanged": 1040808,
+  "additions": 902419,
+  "deletions": 138389,
+  "netLines": 764030,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "use the themed surface for the onboarding summary card so its values show in dark mode on android",
-    "date": "2026-12-21T09:59:57.000+02:00"
+    "message": "add google ads job posted conversion, ad measurement cookies after consent, name google ads in banner and privacy",
+    "date": "2026-12-21T17:25:22.000+02:00"
   },
-  "updatedAt": "2026-12-21T08:16:52.831Z"
+  "updatedAt": "2026-12-21T18:31:23.693Z"
 }
