@@ -1,14 +1,14 @@
 {
-  "commits": 1333,
+  "commits": 1335,
   "reposTouched": 43,
-  "linesChanged": 1028745,
-  "additions": 894576,
-  "deletions": 134169,
-  "netLines": 760407,
+  "linesChanged": 1028754,
+  "additions": 894581,
+  "deletions": 134173,
+  "netLines": 760408,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "keep dead push tokens as revoked and show them in admin devices",
-    "date": "2026-12-20T14:25:52.000+02:00"
+    "message": "use the themed surface for the onboarding summary card so its values show in dark mode on android",
+    "date": "2026-12-21T09:59:57.000+02:00"
   },
-  "updatedAt": "2026-12-21T01:46:16.873Z"
+  "updatedAt": "2026-12-21T08:16:52.831Z"
 }
