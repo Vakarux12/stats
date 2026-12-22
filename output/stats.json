@@ -1,14 +1,14 @@
 {
-  "commits": 1348,
+  "commits": 1350,
   "reposTouched": 43,
-  "linesChanged": 1040888,
-  "additions": 902485,
-  "deletions": 138403,
-  "netLines": 764082,
+  "linesChanged": 1040978,
+  "additions": 902544,
+  "deletions": 138434,
+  "netLines": 764110,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "guest home on android and ios says how posting works and has a describe the job button up top, same as web, and the web button is no longer full width on desktop",
-    "date": "2026-12-21T22:54:51.000+02:00"
+    "message": "service pages pass the ad click id and post tag on to the post form, so a job posted from there counts for the ad that brought the visitor",
+    "date": "2026-12-22T08:35:49.000+02:00"
   },
-  "updatedAt": "2026-12-22T01:09:48.503Z"
+  "updatedAt": "2026-12-22T08:21:39.223Z"
 }
