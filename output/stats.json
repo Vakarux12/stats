@@ -1,14 +1,14 @@
 {
-  "commits": 1367,
+  "commits": 1370,
   "reposTouched": 43,
-  "linesChanged": 1057007,
-  "additions": 911731,
-  "deletions": 145276,
-  "netLines": 766455,
+  "linesChanged": 1057576,
+  "additions": 912000,
+  "deletions": 145576,
+  "netLines": 766424,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "add a page with every service and its price, five new service pages people search for in vilnius, prices in the page titles, and google search console verification",
-    "date": "2026-12-23T23:13:41.000+02:00"
+    "message": "one look for the notification and usage recording popups on ios and android, never both on the same launch and asked only once, and chats open with the name and photo of the person instead of a placeholder title on ios and web",
+    "date": "2026-12-24T00:24:33.000+02:00"
   },
-  "updatedAt": "2026-12-23T21:47:11.418Z"
+  "updatedAt": "2026-12-24T02:09:44.777Z"
 }
