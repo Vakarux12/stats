@@ -1,14 +1,14 @@
 {
-  "commits": 1370,
+  "commits": 1371,
   "reposTouched": 43,
-  "linesChanged": 1057576,
-  "additions": 912000,
-  "deletions": 145576,
-  "netLines": 766424,
+  "linesChanged": 1057953,
+  "additions": 912236,
+  "deletions": 145717,
+  "netLines": 766519,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "one look for the notification and usage recording popups on ios and android, never both on the same launch and asked only once, and chats open with the name and photo of the person instead of a placeholder title on ios and web",
-    "date": "2026-12-24T00:24:33.000+02:00"
+    "message": "tapping a notification opens the screen it is about on android, ios and web, also from the notification list, and a finished job opens where you confirm it",
+    "date": "2026-12-24T10:03:26.000+02:00"
   },
-  "updatedAt": "2026-12-24T02:09:44.777Z"
+  "updatedAt": "2026-12-24T09:44:21.649Z"
 }
