@@ -1,14 +1,14 @@
 {
-  "commits": 1371,
+  "commits": 1430,
   "reposTouched": 43,
-  "linesChanged": 1057953,
-  "additions": 912236,
-  "deletions": 145717,
-  "netLines": 766519,
+  "linesChanged": 1096481,
+  "additions": 940906,
+  "deletions": 155575,
+  "netLines": 785331,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "tapping a notification opens the screen it is about on android, ios and web, also from the notification list, and a finished job opens where you confirm it",
-    "date": "2026-12-24T10:03:26.000+02:00"
+    "message": "Merge remote-tracking branch 'origin/main' into ux-pass",
+    "date": "2026-12-24T18:49:47.000+02:00"
   },
-  "updatedAt": "2026-12-24T09:44:21.649Z"
+  "updatedAt": "2026-12-24T16:58:46.879Z"
 }
