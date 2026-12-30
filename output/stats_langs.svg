@@ -177,17 +177,17 @@ div.ellipsis {
       <h2>Languages Used (By File Size)</h2>
       <div>
         <span class="progress">
-          <span class="progress-item" style="--final-width: 23.186317626932123%; --color: #dea584; --delay: 0.85s;"></span>
-          <span class="progress-item" style="--final-width: 14.445516686382343%; --color: #f1e05a; --delay: 1.05s;"></span>
-          <span class="progress-item" style="--final-width: 13.960998368104004%; --color: #4F5D95; --delay: 1.26s;"></span>
-          <span class="progress-item" style="--final-width: 12.760652442473827%; --color: #e34c26; --delay: 1.46s;"></span>
-          <span class="progress-item" style="--final-width: 9.842248800282698%; --color: #A97BFF; --delay: 1.67s;"></span>
-          <span class="progress-item" style="--final-width: 8.050064546743883%; --color: #F05138; --delay: 1.88s;"></span>
-          <span class="progress-item" style="--final-width: 6.091781295096688%; --color: #3572A5; --delay: 2.08s;"></span>
-          <span class="progress-item" style="--final-width: 4.104573300810392%; --color: #b07219; --delay: 2.28s;"></span>
-          <span class="progress-item" style="--final-width: 2.317815626646611%; --color: #00A2FF; --delay: 2.49s;"></span>
-          <span class="progress-item" style="--final-width: 2.1600203695522047%; --color: #3178c6; --delay: 2.69s;"></span>
-          <span class="progress-item" style="--final-width: 1.939711992627589%; --color: #663399; --delay: 2.90s;"></span>
+          <span class="progress-item" style="--final-width: 23.185906531352742%; --color: #dea584; --delay: 0.85s;"></span>
+          <span class="progress-item" style="--final-width: 14.447033575370602%; --color: #f1e05a; --delay: 1.05s;"></span>
+          <span class="progress-item" style="--final-width: 13.960750838297626%; --color: #4F5D95; --delay: 1.26s;"></span>
+          <span class="progress-item" style="--final-width: 12.760426194912936%; --color: #e34c26; --delay: 1.46s;"></span>
+          <span class="progress-item" style="--final-width: 9.842074296291246%; --color: #A97BFF; --delay: 1.67s;"></span>
+          <span class="progress-item" style="--final-width: 8.049921818346812%; --color: #F05138; --delay: 1.88s;"></span>
+          <span class="progress-item" style="--final-width: 6.091673287244761%; --color: #3572A5; --delay: 2.08s;"></span>
+          <span class="progress-item" style="--final-width: 4.104500526342003%; --color: #b07219; --delay: 2.28s;"></span>
+          <span class="progress-item" style="--final-width: 2.3177745315588414%; --color: #00A2FF; --delay: 2.49s;"></span>
+          <span class="progress-item" style="--final-width: 2.1599820721890968%; --color: #3178c6; --delay: 2.69s;"></span>
+          <span class="progress-item" style="--final-width: 1.9396776013526018%; --color: #663399; --delay: 2.90s;"></span>
           </span>
           </div>
           <ul>
