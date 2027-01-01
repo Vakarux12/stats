@@ -1,14 +1,14 @@
 {
-  "commits": 1651,
+  "commits": 1653,
   "reposTouched": 43,
-  "linesChanged": 1097132,
-  "additions": 941484,
+  "linesChanged": 1097173,
+  "additions": 941525,
   "deletions": 155648,
-  "netLines": 785836,
+  "netLines": 785877,
   "latestCommit": {
     "repo": "Vakarux12/service-app",
-    "message": "a reply in chat no longer sends empty fields, android showed no new messages after one",
-    "date": "2026-12-31T19:51:03.000+02:00"
+    "message": "close open jobs when the client has been offline for 10 days, tell helpers with a pending offer in the app and by push",
+    "date": "2027-01-01T18:47:21.000+02:00"
   },
-  "updatedAt": "2027-01-01T09:09:12.373Z"
+  "updatedAt": "2027-01-01T17:52:47.846Z"
 }
